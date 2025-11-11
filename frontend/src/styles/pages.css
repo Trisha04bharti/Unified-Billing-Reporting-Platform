@@ -1,0 +1,78 @@
+.not-found-container,
+.unauthorized-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.not-found-content,
+.unauthorized-content {
+  background: white;
+  padding: 60px 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+}
+
+.not-found-icon,
+.unauthorized-icon {
+  color: #f44336;
+  margin-bottom: 20px;
+}
+
+.not-found-content h1,
+.unauthorized-content h1 {
+  font-size: 72px;
+  font-weight: 700;
+  color: #f44336;
+  margin: 0;
+  line-height: 1;
+}
+
+.not-found-content h2,
+.unauthorized-content h2 {
+  font-size: 24px;
+  color: #333;
+  margin: 10px 0 20px;
+}
+
+.not-found-content p,
+.unauthorized-content p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.not-found-actions,
+.unauthorized-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.not-found-actions a,
+.unauthorized-actions a {
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .not-found-content,
+  .unauthorized-content {
+    padding: 40px 20px;
+  }
+
+  .not-found-content h1,
+  .unauthorized-content h1 {
+    font-size: 48px;
+  }
+
+  .not-found-content h2,
+  .unauthorized-content h2 {
+    font-size: 20px;
+  }
+}
